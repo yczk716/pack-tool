@@ -8,10 +8,10 @@
   "host_permissions": [
     "*://*.oppomobile.com/*",
     "*://*.oppo.com/*",
-    "http://101.43.50.231:8000/*"
+    "http://127.0.0.1:8000/*"
   ],
   "externally_connectable": {
-    "matches": ["http://101.43.50.231:8000/*"]
+    "matches": ["http://127.0.0.1:8000/*"]
   },
   "background": {
     "service_worker": "background.js"

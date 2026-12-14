@@ -3,7 +3,7 @@
 // ① 每 30 分钟静默回传一次最新 cookie（跟踪 OPPO 的 token 轮换，失败静默跳过，全程无感）
 // ② 手动回传：先问服务器"现在到底是不是失效了"，只有确认失效才打开登录页
 // ③ 登录页标签打开期间检测到 sdkLoginToken 变化（用户完成登录）→ 自动回传 → 关登录页 → 回工具页续跑验证
-const SERVER = "http://101.43.50.231:8000";
+const SERVER = "http://127.0.0.1:8000";
 const ALARM = "silentPush";
 const LOGIN_URL = "https://open.oppomobile.com/public/login/login_page.html";
 const LOGIN_KEY = "loginTabId"; // 存 chrome.storage.session：service worker 会被回收，内存变量不可靠
